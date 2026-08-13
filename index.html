@@ -4,6 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UzaLeo | Seller Onboarding</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="fontawesome-free-7.0.1-web/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -17,7 +22,10 @@
           <li><a href="#how-it-works">How it works</a></li>
           <li><a href="#testimonials">testimonials</a></li>
         </ul>
-        <a href="#hero" class="nav-cta">Start Selling</a>
+        <div>
+          <a href=""><i class="fas fa-chart-line mr-2"></i> Dashboard</a>
+          <a href="#hero" class="nav-cta">Start Selling</a>
+        </div>
       </nav>
     </header>
 
@@ -188,6 +196,68 @@
           <button class="nav-arrow next-btn">❯</button>
         </div>
       </section>
+
+      <div>
+        <div>
+          <header>
+            <h1>Seller Dashboard</h1>
+            <p>Welcome back! Manage your products and track performance.</p>
+            <p>
+              Your User ID:
+              <span>Loading...</span>
+            </p>
+          </header>
+
+          <div>
+            <div>
+              <div>Total Products</div>
+              <div>0</div>
+            </div>
+            <div>
+              <div>Orders Pending</div>
+              <div>0</div>
+            </div>
+            <div>
+              <div>
+                <span>Ksh</span>
+                0.00
+              </div>
+            </div>
+            <div>
+              <div>Today's Views</div>
+              <div>0</div>
+            </div>
+          </div>
+          <div>
+            <h2>Your Listings</h2>
+            <button><i class="fas fa-plus mr-2"></i> Post New Product</button>
+          </div>
+          <div>
+            <i class="fas fa-spinner fa-spin mr-2"></i> Loading your products...
+          </div>
+
+          <div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Product Name</th>
+                  <th>Price (Ksh)</th>
+                  <th>Category</th>
+                  <th>Date Posted</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Rows will be here -->
+              </tbody>
+            </table>
+            <div>
+              You haven't posted any products yet. Click "Post New Product" to
+              start selling!
+            </div>
+          </div>
+        </div>
+      </div>
 
       <section id="contact" class="contact-section">
         <h2>Have a Question? Contact Us</h2>
